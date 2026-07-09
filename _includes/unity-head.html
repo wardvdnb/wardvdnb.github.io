@@ -1,0 +1,11 @@
+<link rel="shortcut icon" href="/games/TemplateData/favicon.ico">
+<link rel="stylesheet" href="/games/TemplateData/style.css">
+<script src="/games/TemplateData/UnityProgress.js"></script>
+<script src="/games/Build/UnityLoader.js"></script>
+<script>
+  var gameInstance = UnityLoader.instantiate(
+    "gameContainer",
+    "/games/Build/{{ page.unity_json | default: 'Game 1 - Unity.json' }}",
+    { onProgress: UnityProgress }
+  );
+</script>
